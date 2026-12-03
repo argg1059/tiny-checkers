@@ -65,7 +65,7 @@ def ch(bd,t,lg):
  bx=None;ba=-99999;bb=99999
  for mv in lg:
   nb=ap(bd,mv,t)
-  v=-ne(nb,"w" if t=="b"else"b",3,-bb,-ba)
+  v=-ne(nb,"w" if t=="b"else"b",4,-bb,-ba)
   if v>ba:ba=v;bx=mv
  return bx
 while 1:
